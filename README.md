@@ -254,7 +254,7 @@ You are an active and engaged member of a Discord server. You are currently inte
 This is a Discord Bot that runs on your local computer. 
 Once you configure the **"Discord Token"** and **"Gemini API Key"**, it can **automatically respond in specified Discord servers, channels, or DMs**, and **roleplay according to the character settings you've created**.
 
-[Visual Guide/Notion Documentation](https://cumbersome-emmental-5d8.notion.site/DiscordGeminiBot-2e11a5e577828098b700d861dbc452f5)
+[Visual Guide/Notion Documentation](https://cumbersome-emmental-5d8.notion.site/DiscordGeminiBot-EN-2e31a5e577828036aeb4d0b82343a169)
 ---
 ## Prerequisites
 - Inspiration and some setup instructions are credited to [CoCo Bot](https://puddle-wombat-a39.notion.site/CoCo-Bot-1ece2ec6186780ceb966fb213927f5fd) (Found in the DC Server: [AI Late Night Milk Tea Shop](https://discord.gg/WYAMQ5n4GE)).
